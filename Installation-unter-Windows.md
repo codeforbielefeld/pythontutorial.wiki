@@ -19,7 +19,7 @@ Die Installation beginnt und lädt die ausgewählte Python-Version herunter und 
 Nachdem sie abgeschlossen ist kannst du den Haken bei "Run PyCharm Edu" setzen und auf "Finish" klicken.
 PyCharm startet dann direkt. Andernfalls kannst du es über das Startmenü auswählen oder über das Desktop-Icon, sofern du ausgewählt hast, dass bei der Installation eins angelegt werden soll.
 
-Nach dem Start wirst du gebeten, die Datenschutzbestimmungen ("Privacy Policy") zu akzeptieren. Klicke dazu auf "I Accept" und dann auf "Continue". Im nächsten Schritt wirst du gefragt, ob du anonyme Nutzungsstatistiken zur Verwendung von PyCharm an den Entwickler JetBrains senden willst. Möchtest du keine Daten senden, dann klickst du auf "Don't Send".
+Nach dem Start wirst du gebeten, die Datenschutzbestimmungen ("Privacy Policy") zu akzeptieren. Klicke dazu auf "I confirm that I have read and accept the terms of this User Agreement" und dann auf "Continue". Im nächsten Schritt wirst du gefragt, ob du anonyme Nutzungsstatistiken zur Verwendung von PyCharm an den Entwickler JetBrains senden willst. Möchtest du keine Daten senden, dann klickst du auf "Don't Send".
 
 Nun startet PyCharm und begrüßt dich mit der Frage, ob du ein "Learner" oder ein "Educator" bist. Da du Python lernen möchtest, solltest du dich hier für den "Learner" entscheiden und dann auf "Start using EduTools" klicken.
 Nun wirst du mit dem Willkommensbildschirm von PyCharm begrüßt, in dem du ein neues Projekt anlegen, ein bestehendes öffnen oder ein bereits online verfügbares herunterladen kannst.

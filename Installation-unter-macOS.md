@@ -1,6 +1,6 @@
 Besuche [die Webseite von PyCharm](https://www.jetbrains.com/de-de/pycharm/download/) und klicke in der rechten Spalte auf "Herunterladen", um die kostenlose "Community-Edition" herunterzuladen.
 
-Der Download der Installationsdatei startet. Nachdem der Download abgeschlossen ist kannst du die heruntergeladene Datei öffnen. Ziehe aus dem sich öffnenden Fenster das PyCharm CE-Icon auf den nebenstendenden Application-Ordner. 
+Der Download der Installationsdatei startet. Nachdem der Download abgeschlossen ist kannst du die heruntergeladene Datei öffnen. Ziehe aus dem sich öffnenden Fenster das PyCharm CE-Icon auf den nebenstendenden Applications-Ordner. 
 
 <img width="455" alt="Ziehe das App-Icon in den Applikations-Ordner" src="https://user-images.githubusercontent.com/7101151/227781124-e6ad9675-fe57-446e-9a73-3bc74e9f4ec3.png">
 

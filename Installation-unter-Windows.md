@@ -1,12 +1,10 @@
-Besuche [die Webseite von PyCharm Edu](https://www.jetbrains.com/de-de/pycharm-edu/) und klicke oben rechts auf "Herunterladen".
-Auf der sich nun öffnenden Seite kannst du erneut auf "Herunterladen" klicken und so die Installationsdatei herunterladen.
+Besuche [die Webseite von PyCharm](https://www.jetbrains.com/de-de/pycharm/download/) und klicke in der rechten Spalte auf "Herunterladen", um die kostenlose "Community-Edition" herunterzuladen.
 
-Öffne die heruntergeladene Datei und befolge die Installationsschritte.
-Bei der Auswahl des Zielverzeichnisses für PyCharm kannst du ein anderes Verzeichnis auswählen. Benötigt werden mindestens 1,3 GB Speicherplatz, je nach später zusätzlich installierten Python-Packages (kurz gesagt Funktionssammlungen z.B. zu Machine Learning, wissenschaftlichem Rechnen etc.) kann mehr Speicherplatz benötigt werden.
+Öffne die heruntergeladene Datei und befolge die Installationsschritte. Es kann notwendig sein, dass du bestätigst, dass die Datei ausgeführt werden darf.
 
-In dem Schritt "Installation Options" kannst du dir ein Desktop-Icon erstellen lassen, wenn du schnelleren Zugriff auf die Entwicklungsumgebung PyCharm erhalten willst. Außerdem kannst du den Pfad um die benötigten Python-Werkzeuge ergänzen. An dieser Stelle würde ich darauf verzichten, da das oft zu Problemen führen kann, wenn verschiedene Versionen von Python auf einem Computer installiert sind.
+In dem Schritt "Installation Options" kannst du dir ein Desktop-Icon erstellen lassen ("Create Desktop Shortcut"), wenn du schnelleren Zugriff auf die Entwicklungsumgebung PyCharm erhalten willst:
 
-Wie in dem selben Schritt ausgewählt wollen wir mit der Python-Version 3.8 arbeiten. Es gibt mittlerweile neuere, da PyCharm aber auf diese Version abgestimmt ist, werden wir diese verwenden.
+![Installations-Optionen](https://user-images.githubusercontent.com/7101151/227785380-fd6405a9-9e8a-4b8b-a276-3fa7a700f080.png)
 
 Der letzte Punkt auf dieser Seite ist die Verknüpfung von PyCharm als Standardprogramm für Dateien, die mit `.py` enden und ein Python-Script beinhalten. In den meisten Fällen ist das eine gute Idee, es sei denn, du verwendest einen anderen Editor, beispielsweise Visual Studio Code oder Sublime Text, um Python-Skripte zu bearbeiten. Das lässt sich im Nachgang aber auch noch verändern.
 Für den Moment solltest du hier den Haken bei `.py` gesetzt lassen.
@@ -16,10 +14,17 @@ Im nächsten Schritt kannst du einen Ordner im Startmenü angeben, in dem PyChar
 Klicke nun auf "Install".
 
 Die Installation beginnt und lädt die ausgewählte Python-Version herunter und installiert PyCharm.
-Nachdem sie abgeschlossen ist kannst du den Haken bei "Run PyCharm Edu" setzen und auf "Finish" klicken.
+Nachdem sie abgeschlossen ist kannst du den Haken bei "Run PyCharm Community Edition" setzen und auf "Finish" klicken.
 PyCharm startet dann direkt. Andernfalls kannst du es über das Startmenü auswählen oder über das Desktop-Icon, sofern du ausgewählt hast, dass bei der Installation eins angelegt werden soll.
 
 Nach dem Start wirst du gebeten, die Datenschutzbestimmungen ("Privacy Policy") zu akzeptieren. Klicke dazu auf "I confirm that I have read and accept the terms of this User Agreement" und dann auf "Continue". Im nächsten Schritt wirst du gefragt, ob du anonyme Nutzungsstatistiken zur Verwendung von PyCharm an den Entwickler JetBrains senden willst. Möchtest du keine Daten senden, dann klickst du auf "Don't Send".
 
-Nun startet PyCharm und begrüßt dich mit der Frage, ob du ein "Learner" oder ein "Educator" bist. Da du Python lernen möchtest, solltest du dich hier für den "Learner" entscheiden und dann auf "Start using EduTools" klicken.
-Nun wirst du mit dem Willkommensbildschirm von PyCharm begrüßt, in dem du ein neues Projekt anlegen, ein bestehendes öffnen oder ein bereits online verfügbares herunterladen kannst.
+Nun startet PyCharm und begrüßt dich mit dem folgenden Bildschirm:
+
+![Willkommensbildschirm von PyCharm](https://user-images.githubusercontent.com/7101151/227785600-54a2a54e-49b0-4220-b1e0-45d5f09bfb44.png)
+
+Klicke in der Seitenleiste auf "Learn" und dann auf "Enable Access":
+
+![Das Learn-Menü von PyCharm](https://user-images.githubusercontent.com/7101151/227785743-1393d9e9-a293-4305-b332-d0728322b1f7.png)
+
+Der Button ändert sich zu "Get Started" – klicke darauf. In der Seitenleiste des neuen Fensters klickst du dann auf "My Courses" und wählst rechts "Open course from disk" aus. Öffne das ZIP-Archiv, das du heruntergeladen hast, beispielsweise die [Grundlagen-Übung](https://github.com/codeforbielefeld/pythontutorial/releases/tag/grundlagen).

@@ -1,6 +1,6 @@
 Willkommen im Wiki!
 
-Hier findest du alle wichtigen Informationen zur Installation und Einrichtung der [Entwicklungsumgebung PyCharm](https://www.jetbrains.com/de-de/pycharm-edu/) und der Verwendung der [EduTools](https://plugins.jetbrains.com/plugin/10081-edutools) im Kontext von PyCharm.
+Hier findest du alle wichtigen Informationen zur Installation und Einrichtung der [Entwicklungsumgebung PyCharm](https://www.jetbrains.com/de-de/pycharm-edu/) und der Verwendung der [JetBrains Academy](https://plugins.jetbrains.com/plugin/10081-jetbrains-academy) im Kontext von PyCharm.
 
 ## Installation von PyCharm
 
@@ -8,6 +8,6 @@ Hier findest du alle wichtigen Informationen zur Installation und Einrichtung de
 * [[Installation unter Ubuntu Linux]]
 * [[Installation unter macOS]]
 
-## Umgang mit den EduTools-Übungen
+## Umgang mit den Academy-Übungen
 
-* [[EduTools-Übungen herunterladen und öffnen]]
+* [[Academy-Übungen herunterladen und öffnen]]

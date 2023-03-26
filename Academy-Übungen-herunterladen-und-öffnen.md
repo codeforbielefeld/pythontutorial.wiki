@@ -1,4 +1,4 @@
-## EduTools-Übungen herunterladen
+## Academy-Übungen herunterladen
 
 Die Übungen werden als ZIP-Archiv unter den [Releases](https://github.com/codeforbielefeld/pythontutorial/releases) zur Verfügung gestellt.
 
@@ -7,7 +7,7 @@ Die jeweils aktuellste Übung ist oben, ältere befinden sich dann chronologisch
 Relevant ist jeweils das ZIP-Archiv (beispielsweise `Grundlagen.zip` für die Grundlagen-Übung).
 Dieses ladet ihr herunter, entpackt es aber **nicht**.
 
-## Die EduTools-Übung öffnen
+## Die Academy-Übung öffnen
 
 Je nach verwendetem Betriebssystem ändert sich das Vorgehen etwas:
 
